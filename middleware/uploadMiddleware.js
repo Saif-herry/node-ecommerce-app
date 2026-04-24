@@ -2,7 +2,7 @@
 
 const multer = require("multer");
 const multerS3 = require("multer-s3");
-const s3 = require("../config/s3");
+const s3 = require("../config/S3.js");
 
 // file filter (keep your logic)
 const fileFilter = (req, file, cb) => {

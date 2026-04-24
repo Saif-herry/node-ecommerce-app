@@ -1,12 +1,15 @@
 {
-  "name": "demo_backend",
+  "name": "node-ecommerce-app",
   "version": "1.0.0",
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js",
     "dev": "nodemon server.js",
-    "build": "tsc"
+    "build": "node scripts/build.js",
+    "start:dist": "node dist/server.js",
+    "pm2:start": "pm2 start ecosystem.config.cjs --env production",
+    "pm2:restart": "pm2 restart node-ecommerce-app"
   },
   "keywords": [],
   "author": "",
